@@ -1,0 +1,60 @@
+{
+ "names": {
+  "bloomfield": "בלומפילד",
+  "hamoshava": "המושבה",
+  "sammy-ofer": "סמי עופר",
+  "teddy": "טדי",
+  "doha": "דוחא",
+  "netanya": "האצטדיון בנתניה",
+  "turner": "טרנר"
+ },
+ "teams": {
+  "מכבי תל אביב": "bloomfield",
+  "הפועל תל אביב": "bloomfield",
+  "בני יהודה": "bloomfield",
+  "מכבי חיפה": "sammy-ofer",
+  "הפועל חיפה": "sammy-ofer",
+  "בית\"ר ירושלים": "teddy",
+  "הפועל ירושלים": "teddy",
+  "הפועל באר שבע": "turner",
+  "מכבי פתח תקוה": "hamoshava",
+  "הפועל פתח תקוה": "hamoshava",
+  "בני סכנין": "doha",
+  "מכבי נתניה": "netanya"
+ },
+ "credits": {
+  "bloomfield": {
+   "file": "File:Bloomfield Stadium, January 2022 - 42.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "<a href=\"//commons.wikimedia.org/wiki/User:Little_Savage\" ti"
+  },
+  "hamoshava": {
+   "file": "File:HaMoshava Stadium (4).JPG",
+   "license": "CC BY-SA 3.0",
+   "author": "<a href=\"//commons.wikimedia.org/wiki/User:Little_Savage\" ti"
+  },
+  "sammy-ofer": {
+   "file": "File:Local derby Sammy Ofer stadium.jpg",
+   "license": "CC BY-SA 4.0",
+   "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D7%"
+  },
+  "teddy": {
+   "file": "File:20161107-teddy-stadium-jerusalem.jpg",
+   "license": "CC0",
+   "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kyon"
+  },
+  "doha": {
+   "file": "File:Doha Stadium01.jpg",
+   "license": "Public domain",
+   "author": "<a href=\"//commons.wikimedia.org/wiki/User:Little_Savage\" ti"
+  },
+  "netanya": {
+   "file": "File:Netanya-Stadium 33.JPG",
+   "license": "CC BY-SA 3.0",
+   "author": "<a href=\"//commons.wikimedia.org/wiki/User:Little_Savage\" ti"
+  }
+ },
+ "missing": [
+  "turner"
+ ]
+}
